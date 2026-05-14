@@ -1,0 +1,19 @@
+# Model weights (large binary files)
+*.pt
+*.pth
+*.onnx
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output data
+*.csv
+screenshot_*.jpg
